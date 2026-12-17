@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0" />
+        <title>Eaglercraft 26.2 (zeus/master)</title>
+        <link type="image/png" rel="icon" href="icon/icon.png">
+        <!-- Early downloads. Inert here: the device profile script copies in the ones this browser reuses. -->
+        <template id="eagler-preloads">
+        </template>
+        <link rel="stylesheet" href="style.css">
+        <div id="epk-data"></div>
+        <script src="epk/data00.js"></script>
+        <script src="epk/data01.js"></script>
+        <script src="epk/data02.js"></script>
+        <script src="epk/data03.js"></script>
+        <script src="epk/data04.js"></script>
+        <script src="epk/data05.js"></script>
+        <script src="epk/data06.js"></script>
+        <script src="epk/data07.js"></script>
+        <script src="epk/data_push.js"></script>
+        <script type="text/javascript" src="script/script00.js"></script>
+        <script type="text/javascript" src="script/script01.js"></script>
+        <script type="text/javascript" src="script/script02.js" id="eagler-device-profile"></script>
+        <script type="text/javascript" src="script/script03.js"></script>
+        <script type="text/javascript" src="script/script04.js"></script>
+        <script type="text/javascript" src="script/script05.js"></script>
+        <script type="module" src="script/script06.js"></script>
+    </head>
+
+    <body>
+        <div id="loading_screen">
+            <div style="text-align:center;">
+                <img id="boot_image" src="icon/boot_image.png" alt="EaglercraftX Wasm-GC" />
+                <div id="mojang_stage" aria-hidden="true"><span class="half left"></span><span class="half right"></span></div>
+                <div id="boot_status">Loading Eaglercraft 26.2 runtime…</div>
+            </div>
+        </div>
+        <div id="game_frame"></div>
+        <div id="rotate_device" role="status" aria-live="polite">
+            <div class="phone" aria-hidden="true"></div>
+            <div><strong>Rotate your device</strong>Eaglercraft requires landscape mode on phones.</div>
+        </div>
+    </body>
+
+</html>
